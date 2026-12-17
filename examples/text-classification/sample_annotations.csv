@@ -1,0 +1,11 @@
+id,text,label,reason
+1,Could you please help me with my order?,request,Asking for assistance with an order
+2,My package arrived broken and I am very disappointed,complaint,Expressing dissatisfaction with damaged product
+3,This service is absolutely wonderful and exceeded my expectations,praise,Positive feedback praising the service
+4,What time do you open on weekends?,inquiry,Asking about business hours
+5,I would like to return this item please,request,Requesting to return a product
+6,I have been waiting for a response for over a week now,complaint,Expressing frustration about delayed response
+7,Great job on the quick delivery thank you,praise,Positive feedback about fast delivery
+8,Can you tell me if this comes in blue?,inquiry,Asking about product availability
+9,Please update my shipping address,request,Requesting a change to delivery address
+10,The quality of this product is much worse than described,complaint,Reporting product quality does not match description
